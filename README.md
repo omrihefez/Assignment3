@@ -1,4 +1,7 @@
 # Assignment3
+
+University project, Ben-Gurion University, winter 2021-2022: a small social network with a server in Java and a client in C++.
+
 Maor Zamsky
 Omri Hefez
 
