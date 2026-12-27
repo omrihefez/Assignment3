@@ -1,0 +1,4 @@
+*.o
+*.class
+Client/bin/BGSclient
+target/
